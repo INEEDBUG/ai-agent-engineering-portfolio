@@ -2,6 +2,8 @@
 
 **从备份里找回对话、从分片里还原录像、从一次麦克风失声里找线索。** 这里收录了六个工程案例，每篇都说明遇到了什么问题、改动了什么，以及怎样判断结果是否可靠。
 
+![三个工程案例示意图，分别是记忆恢复、录像归档和麦克风诊断。](docs/images/overview.svg)
+
 [Agent 与长期记忆](projects/ai-agent-memory-platform/README.md) · [桌面应用](projects/maxgamestudio/README.md) · [存储与恢复](projects/cw701-video-safety/README.md)
 
 ## 按问题找项目
